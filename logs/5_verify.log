@@ -1,0 +1,9 @@
+FAIL  1 · submission/mask_audit.md có phần được tính loss                  chạy: python steps/1_mask_audit.py   (đường tự do: --data <file>)
+FAIL  1 · mask audit có nhận xét của bạn (≥ 2 câu) và đã xoá dòng auto     viết 3–5 câu ở cuối mask_audit.md, xoá dòng <!-- auto -->
+INFO  đường đi: LogiX                                                      
+FAIL  3 · results/compare.json (base best prompt vs adapted)               chạy: python steps/3_compare.py --adapter <adapter>
+FAIL  4 · results/export.json: file GGUF đã export được chạy lại trên dev  chạy: python steps/4_export.py --adapter <adapter>
+FAIL  REPORT.md đã điền (không còn ô [điền …])                             còn 28 ô trống
+INFO  adapter trong repo: ['adapters/n21-lora']                            
+
+5 FAIL
